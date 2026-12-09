@@ -17,37 +17,10 @@ Repositories in this organization may include:
 * Examples of **reproducible computational workflows** using tools such as Git, Python, Jupyter, Quarto, and related technologies.
 * Applications of data and computational methods to **public policy and social science**.
 
-## Teaching philosophy
-
-The goal is to understand **when, why, and how to use them**.
-
-Materials emphasize:
-
-* problem formulation before modeling;
-* clear and reproducible workflows;
-* understanding data before applying algorithms;
-* interpretation alongside computation;
-* responsible use of data and artificial intelligence.
-
-## Courses
-
-Some repositories correspond to courses and workshops in areas such as:
-
-* Introduction to Programming
-* Data Science
-* Data Science for Public Policy
-* Data Science for Economics
-* GovTech and Digital Transformation
-
-Each course repository contains its own syllabus, materials, exercises, and instructions.
-
 ---
 
 ### About
 
 LDataLab is maintained by **Elena Villalobos Nolasco**.
 
-*Learning to work with data means learning to ask better questions.*
-
-
-
+*El chiste es...*
