@@ -21,6 +21,6 @@ Repositories in this organization may include:
 
 ### About
 
-LDataLab is maintained by **Elena Villalobos Nolasco**.
+LDataLab is maintained by **Elena Villalobos** (@ElenaVillano)
 
 *El chiste es...*
